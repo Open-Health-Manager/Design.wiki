@@ -8,6 +8,7 @@ What is the Health Manager?
 * shows more, tells less
 * optimizes the software's own behavior around the patient's behavior
 * speaks in simple terms (5th grade English)
+* inputs and outputs via sound, voice/speech, visuals, etc (whatever modality works best for the human) 
 * measures health status (by minute, hour, day, week, etc)
 * continuously evolves the patient care plan
 
