@@ -14,7 +14,7 @@ What is the Health Manager?
 
 
 ### System Principles
-* Accept any data, output in national standards (FHIR v4, USCDI v2)
+* Accept any data, and output standardized, structured data (FHIR v4, USCDI v2)
 * Standardize digital primary care 
 * Open source care algorithms [use OS models, license our work under Apache v2]
 * Patients own their health data
