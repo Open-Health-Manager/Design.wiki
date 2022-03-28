@@ -28,7 +28,7 @@ What is the Health Manager?
 * Design for everyday life
 * Design for sampling
 
-User Interface Guidelines
+### User Interface Guidelines
 * Remove complexity
 * Direct manipulation
 * Direct terminology
