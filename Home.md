@@ -1,0 +1,15 @@
+What is the Health Manager?
+
+It's a clinically relevant, patient-oriented decision tool
+that shows, predicts, and helps people with their health status.
+* uses and updates the longitudinal, standard patient health record
+* asks for and attends to patient needs and advice
+* occasionally asks for clarification (and patient-generated data)
+* shows more, tells less
+* optimizes the software's own behavior around the patient's behavior
+* speaks in simple terms (5th grade English)
+* measures health status (by minute, hour, day, week, etc)
+* continuously evolves the patient care plan
+
+
+
