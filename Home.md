@@ -35,3 +35,4 @@ What is the Health Manager?
 * Control EmPHasiS
 * Limit typographic styles
 * Color only what needs it
+* Voice it, fast. Hear it, faster.
