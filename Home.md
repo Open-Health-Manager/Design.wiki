@@ -17,6 +17,7 @@ What is the Health Manager?
 * Standardize primary care digitally 
 * Make healthcare algorithms open source
 * Patients own their health data
+* "nothing about me, without me" - all uses of a patients' health data shall be consented in advance by the patient, other than uses required by law
 
 ### Design Principles
 * Build trust
