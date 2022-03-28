@@ -17,7 +17,7 @@ What is the Health Manager?
 * Make healthcare algorithms open source
 * Patients own their health data
 
-Design Principles
+### Design Principles
 * Build trust
 * Promote self-care
 * It's all about you
