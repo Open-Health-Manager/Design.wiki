@@ -1,7 +1,7 @@
 What is the Health Manager?
 
-It's a clinically relevant, patient-oriented decision tool
-that shows, predicts, and helps people with their health status.
+**It's a clinically relevant, patient-oriented decision tool**
+**that shows, predicts, and helps people with their health status.**
 * uses and updates the longitudinal, standard patient health record
 * asks for and attends to patient needs and advice
 * occasionally asks for clarification (and patient-generated data)
@@ -12,4 +12,15 @@ that shows, predicts, and helps people with their health status.
 * continuously evolves the patient care plan
 
 
+### System Design Principles
+* Standardize primary care digitally 
+* Make healthcare algorithms open source
+* Patients own their health data
 
+Design Principles
+* Build trust
+* Promote self-care
+* It's all about you
+* Actionable on day 1, life-changing by year 1
+* Design for everyday life
+* Design for sampling
