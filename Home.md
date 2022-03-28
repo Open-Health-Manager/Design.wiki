@@ -1,6 +1,6 @@
 What is the Health Manager?
 
-**It's a clinically relevant, patient-oriented decision tool**
+**Health Manager is a clinically relevant, patient-oriented decision tool**
 **that shows, predicts, and helps people with their health status.**
 * uses and updates the longitudinal, standard patient health record
 * asks for and attends to patient needs and advice
