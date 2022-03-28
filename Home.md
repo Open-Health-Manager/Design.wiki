@@ -13,7 +13,7 @@ What is the Health Manager?
 * continuously evolves the patient care plan
 
 
-### System Design Principles
+### System Principles
 * Standardize primary care digitally 
 * Make healthcare algorithms open source
 * Patients own their health data
