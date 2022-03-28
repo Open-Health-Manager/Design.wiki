@@ -14,8 +14,9 @@ What is the Health Manager?
 
 
 ### System Principles
-* Standardize primary care digitally 
-* Make healthcare algorithms open source
+* Accept any data, output in national standards (FHIR v4, USCDI v2)
+* Standardize digital primary care 
+* Open source care algorithms [use OS models, license our work under Apache v2]
 * Patients own their health data
 * "Nothing about me, without me" - all uses of a patients' health data shall be consented in advance by the patient, other than uses required by law
 * Only handle information once
