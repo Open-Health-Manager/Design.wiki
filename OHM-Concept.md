@@ -4,7 +4,7 @@
 
 <br/>
 
-**Who are the product users?**  
+**Who are the users?**  
 * Patients 
   * Must be over 18 in order to consent to data use agreeements, but may be acting on behalf of child
   * Focused on the US/US healthcare system, so likely in the US
@@ -16,7 +16,7 @@
 
 <br/>
 
-**What will product do?**  
+**What will it do?**  
 * For patients:
   * Get recommendations on fundamental things patient should be doing to manage their own health
   * Get reminders of actions they should take to maintain or improve their health
