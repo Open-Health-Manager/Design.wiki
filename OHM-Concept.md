@@ -1,5 +1,6 @@
 The Open Health Manager will be an open source application for use by patients, initially those with chronic diseases or underserved populations, to help them more effectively manage their health. It will provide recommendations and reminders on actions they can take to maintain or improve their health (through interaction with their care plan), help connect underserved populations to validated and trusted services (through identifying low cost alternatives such as at home tests), and allow patients to see a more complete and accurate view of their health data (by pulling in data from multiple institutions). Open Health manager will empower patients to improve their health.
 
+<br/>
 
 **What’s the product name?**  
 * Open Health Manager (OHM)
