@@ -43,11 +43,17 @@
 * Make these capabilities more widely available, including for those who may not engage often with healthcare providers
   * Currently it's mainly those managing chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
   * Want to make this capability more applicable to day to day life, help reduce disparities in healthcare, in part by allowing patient's to leverage of subset of the services to get guidance they may not otherwise receive
+* Help increase health literacy
+* Help reduce disparaties in access
+* Eliminate barriers for primary self-care
 <br/>
 <br/>
 
 **What is the novelty?**  
-
+* Provide a more holistic view by pulling in more patient health data, data beyond what's based on US core, which is only a small part (25-30% of EHR data)
+* Does some data cleaning to help remove duplication 
+* Open source and not tied into proprietary services, making it easy to use and tie into services that exist outside of any particular ecosystem
+* Not specific to a device, available to users of any recent smart phone device, including both Android and iOS devices
 
 **What are the boundaries?**  
 
