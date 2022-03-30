@@ -66,4 +66,4 @@ Initial 2022 scope will be focused on the patient's view and their care plan
 
 
 **What are the boundaries?**  
-
+* Mental Health is not currently in focus, instead focus is Physical Health
