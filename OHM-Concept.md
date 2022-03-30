@@ -63,6 +63,7 @@ Initial 2022 scope will be focused on the patient's view and their care plan
 * Open source and not tied into proprietary services, making it easy to use and tie into services that exist outside of any particular ecosystem
 * Not specific to a device, available to users of any recent smart phone device, including both Android and iOS devices
 * Ability to integrate with 3rd party services that may be available to provide decision support to patients
+* Predictive information to encourage health behavior change
 
 
 **What are the boundaries?**  
