@@ -60,7 +60,7 @@ Initial 2022 scope will be focused on the patient's view and their care plan
 **What is the novelty?**  
 * Provide a more holistic view by pulling in more patient health data, data beyond what's based on US core, which is only a small part (25-30% of EHR data)
 * Does some data cleaning to help remove duplication 
-* Open source and not tied into proprietary services, making it easy to use and tie into services that exist outside of any particular ecosystem
+* Open source and not tied into proprietary services, making it possible and tie into services that exist outside of any particular ecosystem
 * Not specific to a device, available to users of any recent smart phone device, including both Android and iOS devices
 * Ability to integrate with 3rd party services that may be available to provide decision support to patients
 * Predictive information to encourage health behavior change
