@@ -14,8 +14,13 @@ Care Plan Experience
 Definition of done:
 
 
-Data Aggregation/Integration 
+Health Data Aggregation
 
+Definition of done:
+
+User can enable read/write access to health data from devices, phone, Apple Health, EHRs, other apps.
+
+Data Sharing with outside Services (e.g., USPTF)
 Definition of done:
 
 
