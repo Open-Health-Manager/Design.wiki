@@ -12,40 +12,35 @@ G1 Providing GUI to support a technical proof of concept of personal health data
 G2 Provide proactive care recommendations
 
 
-Care Plan Experience 
+### Care Plan Experience 
 
 Delivery date April 18, 2022
 
 Caroline/Matt
 
 Definition of done:
+* Support recommendations on fundamental things patient should be doing to manage their own health
+* Support reminders of actions patient should take to maintain or improve their health
 
-Support recommendations on fundamental things patient should be doing to manage their own health
+### Health Data Aggregation
 
-Support reminders of actions patient should take to maintain or improve their health
+Definition of done:
+* User can enable read/write access to health data from devices, phone, Apple Health, EHRs, other apps.
 
-Health Data Aggregation
+### Data Sharing with outside Services (e.g., USPTF)
+Definition of done:
+
+
+### Data Sharing (with outside Services)
 
 Definition of done:
 
 
-User can enable read/write access to health data from devices, phone, Apple Health, EHRs, other apps.
-
-Data Sharing with outside Services (e.g., USPTF)
-Definition of done:
-
-
-Data Sharing (with outside Services)
+### Data Sharing (with people- clinicians/ friends & family)
 
 Definition of done:
+* Ability to share data with providers or family or caregivers
 
 
-Data Sharing (with people- clinicians/ friends & family)
-
-Definition of done:
-
-Ability to share data with providers or family or caregivers
-
-
-Public facing website 
+### Public facing website 
 
