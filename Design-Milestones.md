@@ -1,15 +1,14 @@
-Over next 8 weeks, we plan to accomplish:
+# Over next 8 weeks, we plan to accomplish:
 (in order of priority)
 
-Current target audience:
+## Current target audience:
 
 Patient managing chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
 
-Goals:
+## Goals:
 
-G1 Providing GUI to support a technical proof of concept of personal health data aggregation
-
-G2 Provide proactive care recommendations
+1. Providing GUI to support a technical proof of concept of personal health data aggregation
+2. Provide proactive care recommendations
 
 
 ### Care Plan Experience 
@@ -28,19 +27,24 @@ Definition of done:
 * User can enable read/write access to health data from devices, phone, Apple Health, EHRs, other apps.
 
 ### Data Sharing with outside Services (e.g., USPTF)
+Delivery date May 9, 2022
+
 Definition of done:
 
 
 ### Data Sharing (with outside Services)
+Delivery date May 9, 2022
 
 Definition of done:
 
+### Public facing website 
+Delivery date May 9, 2022
 
 ### Data Sharing (with people- clinicians/ friends & family)
-
+Delivery date May 23, 2022
 Definition of done:
 * Ability to share data with providers or family or caregivers
 
 
-### Public facing website 
+
 
