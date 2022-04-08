@@ -18,6 +18,7 @@ Delivery date April 18, 2022
 Caroline/Matt
 
 Definition of done:
+Within the preventative health hypertension use case, 
 * Support recommendations on fundamental things patient should be doing to manage their own health
 * Support reminders of actions patient should take to maintain or improve their health
 
