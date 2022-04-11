@@ -3,7 +3,8 @@
 
 ## Current target audience:
 
-Patient managing chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
+* Underserved populations
+* Patient managing chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
 
 ## Goals:
 
@@ -38,9 +39,6 @@ Definition of done:
 Delivery date May 9, 2022
 
 Definition of done:
-
-### Public facing website 
-Delivery date May 9, 2022
 
 ### Data Sharing (with people- clinicians/ friends & family)
 Delivery date May 23, 2022
