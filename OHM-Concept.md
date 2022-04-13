@@ -3,8 +3,8 @@ The Open Health Manager will be an open source application for use by patients, 
 <br/>
 
 **What’s the product name?**  
-* Open Health Manager (OHM)
-  * Note: this may change to "Health Manager" or "Patient Health Manager" in the future, but for now it's OHM
+* Rosie, the Health Manager
+  * Note: this was formerly "Open Health Manager" or OHM
 
 <br/>
 
@@ -14,8 +14,8 @@ Initial 2022 scope will be focused on Patients
   * All 
     * Must be over 18 in order to consent to data use agreeements, but may be acting on behalf of child
     * Focused on the US/US healthcare system, so likely in the US
-  * Those managing a chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
   * Underserved populations
+  * Those managing a chronic conditions or with multiple co-morbidities that need to try to manage their health data across institutions
 * Providers
   * With patient's consent providers (physicians, clinicians, specialists, etc.) can receive and view some of the patient's data
 * Family or Caregivers
