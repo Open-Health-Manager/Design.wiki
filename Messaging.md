@@ -12,16 +12,16 @@ to MAKE HEALTH SIMPLE!
 
 Rosie the Health Manager
 is free software for patients and clinicians that
-transforms patient data and makes it available to the patient and any patient-consented services (clinical, health, social, educational, financial, etc).  
+transforms patient data and makes it available to the patient and any patient-consented services  (clinical, health, social, educational, financial, etc).  
 
 How Rosie works: 
 * Rosie makes your health record.
-** //Rosie puts together your health record.
+* //Rosie puts together your health record.
 * Rosie highlights missing info.
 * Rosie asks questions.
 * Rosie highlights preventative health care, just for you.
 * Rosie learns what health [education] you need.
-** //Rosie works on what health [education] you need. 
+* //Rosie works on what health [education] you need. 
 * Rosie gets better all the time. [we’re updating it often]
 * Rosie nudges you to drive your primary self-care.
 
