@@ -14,7 +14,8 @@ to MAKE HEALTH SIMPLE!
 
 Rosie the Health Manager
 is free software for patients and clinicians that
-transforms patient data and makes it available to the patient and any patient-consented services  (clinical, health, social, educational, financial, etc).  
+transforms patient data and makes it available to the patient 
+and any patient-consented services  (clinical, health, social, educational, financial, etc).  
 
 How Rosie works: 
 * Rosie makes your health record.
