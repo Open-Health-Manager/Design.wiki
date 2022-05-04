@@ -1,10 +1,12 @@
-Rosie the Health Manager helps me get better.
+Rosie the Health Manager
+ helps me get better.
 It’s free software for patients to make health simple.
 
 ***
 
 
-Rosie the Health Manager is humans and machines 
+Rosie the Health Manager
+ is humans and machines 
 teamed up together 
 to MAKE HEALTH SIMPLE!
 
@@ -57,4 +59,5 @@ We need your investment.
  MITRE is investing $800k in 2022.
 The project needs an additional $250K in community investments in Rosie (a tax deductible donation). 
 
-The Rosie software is licensed under the Apache 2 license. This project will always be open source.
+The Rosie software is licensed under the Apache 2 license.
+ This project will always be open source.
