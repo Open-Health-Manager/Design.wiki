@@ -7,3 +7,5 @@
 | June 28, 2022  | Preeclampsia is one type of hypertensive disorder, massage this a bit  | Replace preeclampsia with hypertensive disorder  | 
 | June 28, 2022  | Auxiliary folks - pharmacists, nurses, lactation services, midwives how can these folks get added in | Rosie is introduced to Alyssa by her pharmacist |
 | June 28, 2022  | More realistic that Dr. would be first person to talk with Alyssa about hypertension as OBGYNs become PCPs for pregnant women | Mentioned that her doctors talked with her about hypertension before Rosie recommended getting screened |
+| June 28, 2022  | Clear location sharing permissions (patient/data privacy) | Check that this is addressed in the design |
+
