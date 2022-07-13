@@ -2,7 +2,7 @@
 
 |  Date feedback received |  Comment |  Resolution | 
 |---|---|---|
-| June 28, 2022   | Changing Alyssa's race to Southeastern Asian  | Introduce intersectional personas at the start, Consider Southeastern Asian identity in other personas/load balancing parts of identity (income, race, etc.)  |  
+| June 28, 2022   | Changing Alyssa's race to Southeastern Asian  | Remove low-socioeconomic aspects of story |  
 | June 28, 2022  | Make story character images/names more culturally attuned  | Replaced images in to be story, need to replace images in overview   | 
 | June 28, 2022  | Preeclampsia is one type of hypertensive disorder, massage this a bit  | Replace preeclampsia with hypertensive disorder  | 
 | June 28, 2022  | Auxiliary folks - pharmacists, nurses, lactation services, midwives how can these folks get added in | Rosie is introduced to Alyssa by her pharmacist |
