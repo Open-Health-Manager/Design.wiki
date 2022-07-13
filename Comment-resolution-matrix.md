@@ -8,4 +8,4 @@
 | June 28, 2022  | Auxiliary folks - pharmacists, nurses, lactation services, midwives how can these folks get added in | Rosie is introduced to Alyssa by her pharmacist |
 | June 28, 2022  | More realistic that Dr. would be first person to talk with Alyssa about hypertension as OBGYNs become PCPs for pregnant women | Mentioned that her doctors talked with her about hypertension before Rosie recommended getting screened |
 | June 28, 2022  | Clear location sharing permissions (patient/data privacy) | Check that this is addressed in the design |
-
+| June 28, 2022  | What is the difference between Rosie and MyChart, Apple Health and Common Health | Slide addressing Rosie's unique values (e.g., patient-centric as opposed to institution-centric, free, open source, cross-platform, integrated (all my data in one place) |
